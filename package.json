@@ -1,0 +1,24 @@
+{
+  "name": "differential-oracle-bench",
+  "version": "1.0.0",
+  "description": "Failure-modes-first reproducible benchmark driver and seeded synthetic differential oracle",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/oracle.test.mjs",
+    "oracle": "node src/oracle.mjs",
+    "bench": "node src/bench.mjs"
+  },
+  "keywords": [
+    "differential-testing",
+    "oracle",
+    "benchmark",
+    "rfc9110",
+    "utf8",
+    "utf16",
+    "zero-dependencies"
+  ]
+}
